@@ -36,12 +36,12 @@
         <p style="font-size: 20px;">下に、いくつかのリンクをしょうかいします。やくだててください。</p>
     </div>
 
-<TABLE BORDER="0" WIDTH="1200" CELLSPACING="10" CELLPADDING="2" align=center>
+<TABLE BORDER="0" WIDTH="1200" CELLSPACING="7" CELLPADDING="2" align=center>
     <TR align=left>
     <FONT color="#cc99ff" SIZE="5">
 <!-- f0001ファイルへリンク。（ここから） -->
       <TD WIDTH="20%" VALIGN="TOP">
-	<IMG BORDER="0" SRC="./1nen/img/01.png" width="20%" height="20%">
+	<IMG BORDER="0" SRC="./1nen/img/01.png" width="15%" height="15%">
         <a href="./1nen/f0001.html" data-auto-title>f0001...
         </a>
           <script>
@@ -64,14 +64,30 @@
 <!-- f0001ファイルへリンク。（ここまで） -->
 <!-- f0002ファイルへリンク。（ここから） -->
       <TD WIDTH="20%" VALIGN="TOP">
-	<IMG BORDER="0" SRC="./1nen/img/02.png" width="20%" height="20%">
+	<IMG BORDER="0" SRC="./1nen/img/02.png" width="15%" height="15%">
         <a href="./1nen/f0002.html" data-auto-title>f0002...
         </a>
+          <script>
+             document.querySelectorAll('a[data-auto-title]').forEach(async (link) => {
+             try {
+                   const res = await fetch(link.href);
+                   if (!res.ok) return;
+                   const html = await res.text();
+                   const doc = new DOMParser().parseFromString(html, 'text/html');
+                   const title = doc.querySelector('title')?.textContent?.trim();
+                   if (title) {
+                                 link.textContent = title;
+                              }
+                   } catch (e) {
+                                 // 取得できない場合は元のテキストのままにする
+                              }
+             });
+          </script>
       </TD>
 <!-- f0002ファイルへリンク。（ここまで） -->
 <!-- f0003ファイルへリンク。（ここから） -->
       <TD WIDTH="20%" VALIGN="TOP">
-	<IMG BORDER="0" SRC="./1nen/img/03.png" width="20%" height="20%">
+	<IMG BORDER="0" SRC="./1nen/img/03.png" width="15%" height="15%">
         <a href="./1nen/f0003.html" data-auto-title>f0003...
         </a>
           <script>
@@ -94,7 +110,7 @@
 <!-- f0003ファイルへリンク。（ここまで） -->
 <!-- f0004ファイルへリンク。（ここから） -->
       <TD WIDTH="20%" VALIGN="TOP">
-	<IMG BORDER="0" SRC="./1nen/img/04.png" width="20%" height="20%">
+	<IMG BORDER="0" SRC="./1nen/img/04.png" width="15%" height="15%">
         <a href="./1nen/f0004.html" data-auto-title>f0004...
         </a>
           <script>
@@ -117,7 +133,7 @@
 <!-- f0004ファイルへリンク。（ここまで） -->
 <!-- f0005ファイルへリンク。（ここから） -->
       <TD WIDTH="20%" VALIGN="TOP">
-	<IMG BORDER="0" SRC="./1nen/img/05.png" width="20%" height="20%">
+	<IMG BORDER="0" SRC="./1nen/img/05.png" width="15%" height="15%">
         <a href="./1nen/f0005.html" data-auto-title>f0005...
         </a>
           <script>
@@ -142,7 +158,7 @@
     </FONT>
     </TR>
 </TABLE>
-<BR><BR><BR>
+<BR>
 
 	<div class="section">
         <h2>こまったことや聞きたいことがある時は、早目に知らせましょう！</h2>
