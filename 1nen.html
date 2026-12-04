@@ -38,28 +38,28 @@
 
 <TABLE BORDER="0" WIDTH="550" CELLSPACING="10" CELLPADDING="4">
     <TR align=center>
-    <script>
-       document.querySelectorAll('a[data-auto-title]').forEach(async (link) => {
-       try {
-             const res = await fetch(link.href);
-             if (!res.ok) return;
-             const html = await res.text();
-             const doc = new DOMParser().parseFromString(html, 'text/html');
-             const title = doc.querySelector('title')?.textContent?.trim();
-             if (title) {
-                          link.textContent = title;
-                        }
-             } catch (e) {
-                           // 取得できない場合は元のテキストのままにする
-                        }
-       });
-    </script>
     <FONT color="#cc99ff" SIZE="5">
 <!-- f0001ファイルへリンク。（ここから） -->
       <TD WIDTH="20%" VALIGN="TOP">
 	<IMG BORDER="0" SRC="./1nen/img/01.png" width="30%" height="30%">
         <a href="./1nen/f0001.html" data-auto-title>f0001...
         </a>
+          <script>
+             document.querySelectorAll('a[data-auto-title]').forEach(async (link) => {
+             try {
+                   const res = await fetch(link.href);
+                   if (!res.ok) return;
+                   const html = await res.text();
+                   const doc = new DOMParser().parseFromString(html, 'text/html');
+                   const title = doc.querySelector('title')?.textContent?.trim();
+                   if (title) {
+                                 link.textContent = title;
+                              }
+                   } catch (e) {
+                                 // 取得できない場合は元のテキストのままにする
+                              }
+             });
+          </script>
       </TD>
 <!-- f0001ファイルへリンク。（ここまで） -->
 <!-- f0002ファイルへリンク。（ここから） -->
@@ -74,6 +74,22 @@
 	<IMG BORDER="0" SRC="./1nen/img/03.png" width="30%" height="30%">
         <a href="./1nen/f0003.html" data-auto-title>f0003...
         </a>
+          <script>
+             document.querySelectorAll('a[data-auto-title]').forEach(async (link) => {
+             try {
+                   const res = await fetch(link.href);
+                   if (!res.ok) return;
+                   const html = await res.text();
+                   const doc = new DOMParser().parseFromString(html, 'text/html');
+                   const title = doc.querySelector('title')?.textContent?.trim();
+                   if (title) {
+                                 link.textContent = title;
+                              }
+                   } catch (e) {
+                                 // 取得できない場合は元のテキストのままにする
+                              }
+             });
+          </script>
       </TD>
 <!-- f0003ファイルへリンク。（ここまで） -->
 <!-- f0004ファイルへリンク。（ここから） -->
@@ -81,6 +97,22 @@
 	<IMG BORDER="0" SRC="./1nen/img/04.png" width="30%" height="30%">
         <a href="./1nen/f0004.html" data-auto-title>f0004...
         </a>
+          <script>
+             document.querySelectorAll('a[data-auto-title]').forEach(async (link) => {
+             try {
+                   const res = await fetch(link.href);
+                   if (!res.ok) return;
+                   const html = await res.text();
+                   const doc = new DOMParser().parseFromString(html, 'text/html');
+                   const title = doc.querySelector('title')?.textContent?.trim();
+                   if (title) {
+                                 link.textContent = title;
+                              }
+                   } catch (e) {
+                                 // 取得できない場合は元のテキストのままにする
+                              }
+             });
+          </script>
       </TD>
 <!-- f0004ファイルへリンク。（ここまで） -->
 <!-- f0005ファイルへリンク。（ここから） -->
@@ -88,6 +120,22 @@
 	<IMG BORDER="0" SRC="./1nen/img/05.png" width="30%" height="30%">
         <a href="./1nen/f0005.html" data-auto-title>f0005...
         </a>
+          <script>
+             document.querySelectorAll('a[data-auto-title]').forEach(async (link) => {
+             try {
+                   const res = await fetch(link.href);
+                   if (!res.ok) return;
+                   const html = await res.text();
+                   const doc = new DOMParser().parseFromString(html, 'text/html');
+                   const title = doc.querySelector('title')?.textContent?.trim();
+                   if (title) {
+                                 link.textContent = title;
+                              }
+                   } catch (e) {
+                                 // 取得できない場合は元のテキストのままにする
+                              }
+             });
+          </script>
       </TD>
 <!-- f0005ファイルへリンク。（ここまで） -->
 
