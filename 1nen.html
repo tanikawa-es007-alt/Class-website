@@ -54,6 +54,22 @@
     </script>
 
 <TABLE BORDER="0" WIDTH="550" CELLSPACING="10" CELLPADDING="4">
+    <script>
+       document.querySelectorAll('a[data-auto-title]').forEach(async (link) => {
+       try {
+             const res = await fetch(link.href);
+             if (!res.ok) return;
+             const html = await res.text();
+             const doc = new DOMParser().parseFromString(html, 'text/html');
+             const title = doc.querySelector('title')?.textContent?.trim();
+             if (title) {
+                          link.textContent = title;
+                        }
+             } catch (e) {
+                           // 取得できない場合は元のテキストのままにする
+                        }
+       });
+    </script>
     <TR align=center>
     <FONT color="#cc99ff" SIZE="5">
 <!-- f0001ファイルへリンク。（ここから） -->
